@@ -1,0 +1,2 @@
+{"default": {"required": ["patient_name", "dob", "member_id", "diagnosis", "service", "referring_npi", "signed"], "needs_notes": false},
+ "bluepeak health": {"required": ["patient_name", "dob", "member_id", "diagnosis", "service", "referring_npi", "signed"], "needs_notes": true, "prior_auth_for": ["mri", "ct"]}}

@@ -1,0 +1,7 @@
+FAX FROM: Riverside Family Clinic   Phone: 555-201-3344
+Patient Name: Jordan Sample
+DOB: 04/12/1981
+Insurance: BluePeak Health   Member ID: BPH-99812
+Diagnosis code: M54.5
+Service requested: MRI lumbar spine
+Referring provider NPI: 1234567890
